@@ -55,6 +55,8 @@ Every finding needs at least one evidence asset and, where code is involved, a s
 
 ## 7. Deliverables
 
+**Language.** Write every deliverable in the client's language: Spanish (`meta.language` `"es"`) unless the engagement names another. That covers `audit.json` (every human-readable string), `report.md` and the report PDF. Code, commands, paths, identifiers and quoted output stay as they are.
+
 1. **`audit/audit.json`**, the `univerlab.audit/1` contract: `meta.status` `"draft"`, `visibility` `"private"`, `deliverables` `{}`.
 2. **`audit/assets/`**: every evidence file referenced in `assets`.
 3. **`report/report.md`**: executive summary; scope and method (environment, versions, tools, sandbox changes); the coverage table; every finding in full (description, reproduction, root cause with code references, impact, recommendation); what is done well, only when backed by a test you ran; limitations; appendix.
